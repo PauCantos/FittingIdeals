@@ -4,3 +4,7 @@ blueprint/web/
 blueprint/print/
 *.paux
 blueprint/lean_decls
+
+# Local only (not published)
+.claude/
+docs/zulip-announcement.md
