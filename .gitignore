@@ -1,0 +1,6 @@
+.lake/
+*.olean
+blueprint/web/
+blueprint/print/
+*.paux
+blueprint/lean_decls
